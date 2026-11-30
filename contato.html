@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | NEXORA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">NEXORA</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="cases.html">Cases</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pagina-banner">
+            <p class="destaque">FALE CONOSCO</p>
+            <h1>Vamos construir algo incrível juntos?</h1>
+            <p>Entre em contato com nossa equipe e descubra novas possibilidades.</p>
+        </section>
+
+        <section class="conteudo-pagina contato-layout">
+            <div class="contato-texto">
+                <h2>Estamos prontos para ouvir você.</h2>
+                <p>
+                    Tem uma ideia, um projeto ou deseja conhecer
+                    nossas soluções? Envie uma mensagem.
+                </p>
+
+                <p><strong>E-mail:</strong> contato@nexora.com.br</p>
+                <p><strong>Atendimento:</strong> Segunda a sexta-feira</p>
+            </div>
+
+            <form class="formulario" action="mailto:contato@nexora.com.br" method="post" enctype="text/plain">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+                <label for="assunto">Assunto</label>
+                <input type="text" id="assunto" name="assunto" placeholder="Qual é o assunto?" required>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+                <button type="submit" class="botao">Enviar mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NEXORA Tecnologia. Todos os direitos reservados.</p>
+        <p>Transformando ideias em soluções digitais.</p>
+    </footer>
+
+</body>
+
+</html>
